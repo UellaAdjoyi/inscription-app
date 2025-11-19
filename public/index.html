@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - App Demo CI/CD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1> Formulaire d'Inscription</h1>
+            <p class="subtitle">Projet de démonstration CI/CD avec GitHub Actions</p>
+        </header>
+
+        <div class="form-container">
+            <form id="inscriptionForm">
+                <div class="form-group">
+                    <label for="nom">Nom *</label>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="prenom">Prénom *</label>
+                    <input type="text" id="prenom" name="prenom" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telephone">Téléphone</label>
+                    <input type="tel" id="telephone" name="telephone" placeholder="0601020304" pattern="[0-9]{10}">
+                    <small>Format: 10 chiffres sans espaces</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="date_naissance">Date de naissance</label>
+                    <input type="date" id="date_naissance" name="date_naissance">
+                </div>
+
+                <div class="form-group">
+                    <label for="mot_de_passe">Mot de passe *</label>
+                    <input type="password" id="mot_de_passe" name="mot_de_passe" required minlength="6">
+                    <small>Au moins 6 caractères</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirm_password">Confirmer le mot de passe *</label>
+                    <input type="password" id="confirm_password" name="confirm_password" required>
+                </div>
+
+                <div id="error-messages" class="error-messages"></div>
+                <div id="success-message" class="success-message"></div>
+
+                <button type="submit" id="submitBtn" class="btn-submit">
+                    S'inscrire
+                </button>
+            </form>
+        </div>
+
+        <div class="users-list">
+            <h2>Utilisateurs inscrits</h2>
+            <button id="loadUsersBtn" class="btn-secondary">Charger les utilisateurs</button>
+            <div id="usersList"></div>
+        </div>
+
+        <footer>
+            <p>Projet réalisé par Akuwa Adjoyi | UTBM 2025</p>
+            <p class="tech-stack">Stack: HTML/CSS/JS • PHP • MySQL • GitHub Actions</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

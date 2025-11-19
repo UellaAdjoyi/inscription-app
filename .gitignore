@@ -1,0 +1,34 @@
+# Dépendances
+/vendor/
+node_modules/
+
+# Configuration locale
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Tests
+.phpunit.result.cache
+coverage/
+
+# Build
+build/
+dist/
+
+# Temporaire
+tmp/
+temp/
